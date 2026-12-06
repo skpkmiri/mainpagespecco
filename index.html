@@ -486,24 +486,136 @@
                     <span class="text-xs font-extrabold text-amber-950 uppercase tracking-wider">Penghargaan Juri</span>
                 </div>
 
-                <!-- Sijil Penghargaan Juri (Ditutup Sementara Untuk Kemaskini) -->
-                <a href="#" onclick="showToast('Ditutup sementara untuk kemaskini sijil', true); return false;" class="menu-item flex items-center p-2.5 bg-neutral-900/75 backdrop-blur-xl rounded-2xl shadow-lg border border-neutral-500/40 opacity-85 cursor-not-allowed group transition-all duration-300">
-                    <div class="w-10 h-10 flex-shrink-0 bg-gradient-to-br from-neutral-600 to-neutral-800 rounded-full flex items-center justify-center text-gray-300 shadow-inner relative">
-                        <i class="fas fa-lock text-base"></i>
+                <!-- Sijil Penghargaan Juri (Dibuka Semula -> Buka Sub-Halaman Juri) -->
+                <button onclick="showView('juri')" class="w-full text-left menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-10 h-10 flex-shrink-0 bg-gradient-to-br from-amber-500 to-yellow-600 rounded-full flex items-center justify-center text-white shadow-md ring-2 ring-amber-300/40 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-award text-base"></i>
                     </div>
                     <div class="ml-3 flex-1 min-w-0">
-                        <div class="flex items-center gap-1.5 flex-wrap">
-                            <h2 class="font-bold text-gray-200 text-sm tracking-wide">Sijil Penghargaan Juri</h2>
-                            <span class="text-[9px] font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded-full">Ditutup Sementara</span>
-                        </div>
-                        <p class="text-[11px] text-gray-300/80 mt-0.5 truncate">Ditutup sementara untuk kemaskini sijil</p>
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">Sijil Penghargaan Juri</h2>
+                        <p class="text-[11px] text-amber-200/75 truncate">Muat turun e-Sijil penghargaan mengikut nama juri</p>
                     </div>
-                    <i class="fas fa-ban text-gray-400/70 text-xs ml-2"></i>
-                </a>
+                    <i class="fas fa-chevron-right text-amber-400/70 group-hover:text-amber-300 group-hover:translate-x-1 transition-all text-xs ml-2"></i>
+                </button>
 
                 <!-- Butang Kembali -->
                 <button onclick="showView('main')" class="w-full mt-5 py-3 bg-gradient-to-r from-amber-700 via-amber-800 to-amber-900 hover:from-amber-600 hover:to-amber-800 text-white rounded-2xl shadow-lg font-bold text-sm tracking-widest transition-all border border-amber-400/50 flex items-center justify-center active:scale-95">
                     <i class="fas fa-arrow-left mr-2"></i> KEMBALI
+                </button>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- HALAMAN 5: SIJIL PENGHARGAAN JURI          -->
+            <!-- ========================================== -->
+            <div id="view-juri" class="hidden space-y-2.5 animate-fade-in">
+                <div class="text-center mb-2 bg-amber-950/10 backdrop-blur-sm py-2 px-3 rounded-xl border border-amber-900/15">
+                    <h2 class="text-base font-extrabold text-amber-950 uppercase tracking-wider">Sijil Penghargaan Juri</h2>
+                    <p class="text-[11px] text-amber-900 font-medium">Pilih nama juri di bawah untuk muat turun</p>
+                </div>
+
+                <!-- 1. AWANGKU AZWANI -->
+                <a href="https://drive.google.com/file/d/1EAbW_UawsLBsIu-rs81kGFMIQRx0pThJ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">1</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">AWANGKU AZWANI</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 2. NICHOLAS -->
+                <a href="https://drive.google.com/file/d/1jrV1neL3qRMPrFbnQ-kVSV3ovxLoR0jo/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">2</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">NICHOLAS</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 3. STEPHANIE -->
+                <a href="https://drive.google.com/file/d/1DHYkh-fUSnYuNJD_HzyYvRAkePaYgDcO/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">3</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">STEPHANIE</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 4. VANITHA -->
+                <a href="https://drive.google.com/file/d/1i-t1i43lwjZUlH47H2bGN9e8EmxqxIJJ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">4</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">VANITHA</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 5. NUR BAINUN -->
+                <a href="https://drive.google.com/file/d/11Z0-KbsP-fVR1uPoxOK3iUZqGFXtfE2j/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">5</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">NUR BAINUN</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 6. SITI NURULHUDA -->
+                <a href="https://drive.google.com/file/d/1usOUYFkYy8hjfHnNGOr-o9HZinKqzdAD/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">6</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">SITI NURULHUDA</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 7. NASTERINA CHRISTINE -->
+                <a href="https://drive.google.com/file/d/1x52hYf_z0HcPOxt6x44JaYI1FTspZMIy/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">7</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">NASTERINA CHRISTINE</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 8. FAZRI SABEH -->
+                <a href="https://drive.google.com/file/d/1t1mYdWUoA8NdzxQ7vNB90wffP5byROzG/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">8</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">FAZRI SABEH</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 9. EDWIN BONG -->
+                <a href="https://drive.google.com/file/d/10atioPm2vrJe2bXCTZ5t0aQPZclaBQez/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">9</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">EDWIN BONG</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- 10. HERITOS MULING -->
+                <a href="https://drive.google.com/file/d/1619SHLHgDUS_r9O4IAx22_rn2A2WDFLD/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="menu-item sarawak-card flex items-center p-2.5 rounded-2xl group">
+                    <div class="w-9 h-9 flex-shrink-0 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center text-white font-bold text-xs shadow-md ring-2 ring-amber-400/30 group-hover:scale-110 transition-transform">10</div>
+                    <div class="ml-3 flex-1 min-w-0">
+                        <h2 class="font-bold text-white text-sm tracking-wide truncate">HERITOS MULING</h2>
+                        <p class="text-[10px] text-amber-200/75 truncate">e-Sijil Penghargaan Juri</p>
+                    </div>
+                    <i class="fas fa-external-link-alt text-amber-400/70 group-hover:text-amber-300 text-xs ml-2"></i>
+                </a>
+
+                <!-- Butang Kembali ke Sijil Karnival -->
+                <button onclick="showView('sijil')" class="w-full mt-5 py-3 bg-gradient-to-r from-amber-700 via-amber-800 to-amber-900 hover:from-amber-600 hover:to-amber-800 text-white rounded-2xl shadow-lg font-bold text-sm tracking-widest transition-all border border-amber-400/50 flex items-center justify-center active:scale-95">
+                    <i class="fas fa-arrow-left mr-2"></i> KEMBALI KE SIJIL KARNIVAL
                 </button>
             </div>
 
@@ -598,7 +710,7 @@
     <script>
         // Fungsi bertukar sub-halaman (SPA Navigation)
         function showView(viewName) {
-            const views = ['main', 'peserta', 'galeri', 'sijil'];
+            const views = ['main', 'peserta', 'galeri', 'sijil', 'juri'];
             
             views.forEach(v => {
                 const el = document.getElementById('view-' + v);
